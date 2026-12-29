@@ -27,5 +27,5 @@ def rotate_array (nums : list[int], k : int):
     nums[k:] = reversed(nums[k:])
 
 nums = [1,2,3,4,5,6]
-rotate_array(nums, 6)
+rotate_array(nums, 3)
 print(nums)
